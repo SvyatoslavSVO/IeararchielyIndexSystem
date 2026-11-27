@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog id="cat_root" name="Каталог IT-оборудования" status="active">
+  <category id="cat_servers" name="Серверы" region="msk" status="active">
+    <group id="grp_rack" name="Стоечные серверы" form_factor="rack">
+      <item id="srv_01" name="RackServer R240" price="245000" in_stock="true" vendor="AstraTech" />
+      <item id="srv_02" name="RackServer R750" price="590000" in_stock="true" vendor="AstraTech" />
+      <item id="srv_03" name="RackServer N120" price="180000" in_stock="false" vendor="NordSys" />
+    </group>
+    <group id="grp_blade" name="Блейд-серверы" form_factor="blade">
+      <item id="srv_04" name="BladeNode B40" price="410000" in_stock="true" vendor="NordSys" />
+    </group>
+  </category>
+  <category id="cat_storage" name="Системы хранения" region="spb" status="active">
+    <group id="grp_nvme" name="NVMe-массивы" interface="NVMe">
+      <item id="stg_01" name="FlashArray F10" price="720000" in_stock="true" vendor="DataCore" />
+      <item id="stg_02" name="FlashArray F20" price="1150000" in_stock="true" vendor="DataCore" />
+    </group>
+    <group id="grp_nas" name="NAS-хранилища" interface="Ethernet">
+      <item id="stg_03" name="OfficeNAS S4" price="95000" in_stock="true" vendor="AstraTech" />
+    </group>
+  </category>
+  <category id="cat_network" name="Сетевое оборудование" region="msk" status="active">
+    <item id="net_01" name="CoreSwitch 48P" price="165000" in_stock="true" vendor="LinkPro" />
+    <item id="net_02" name="EdgeRouter X8" price="210000" in_stock="false" vendor="LinkPro" />
+  </category>
+</catalog>

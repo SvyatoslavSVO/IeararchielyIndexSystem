@@ -1,0 +1,245 @@
+{
+  "id": "company",
+  "name": "ООО ТехноСфера",
+  "attributes": {
+    "type": "organization",
+    "location": "Москва",
+    "status": "active",
+    "budget": 50000000
+  },
+  "children": [
+    {
+      "id": "dept_it",
+      "name": "Департамент разработки",
+      "attributes": {
+        "type": "department",
+        "location": "Москва",
+        "status": "active",
+        "budget": 24000000
+      },
+      "children": [
+        {
+          "id": "team_backend",
+          "name": "Команда Backend",
+          "attributes": {
+            "type": "team",
+            "location": "Москва",
+            "status": "active",
+            "stack": "Python",
+            "budget": 10000000
+          },
+          "children": [
+            {
+              "id": "emp_101",
+              "name": "Иванов Алексей",
+              "attributes": {
+                "type": "employee",
+                "role": "Lead Developer",
+                "location": "Москва",
+                "status": "active",
+                "grade": "senior"
+              }
+            },
+            {
+              "id": "emp_102",
+              "name": "Петрова Мария",
+              "attributes": {
+                "type": "employee",
+                "role": "Backend Developer",
+                "location": "Санкт-Петербург",
+                "status": "active",
+                "grade": "middle"
+              }
+            },
+            {
+              "id": "emp_103",
+              "name": "Сидоров Дмитрий",
+              "attributes": {
+                "type": "employee",
+                "role": "Database Engineer",
+                "location": "Москва",
+                "status": "active",
+                "grade": "senior"
+              }
+            }
+          ]
+        },
+        {
+          "id": "team_data",
+          "name": "Команда Data Engineering",
+          "attributes": {
+            "type": "team",
+            "location": "Санкт-Петербург",
+            "status": "active",
+            "stack": "Python",
+            "budget": 8000000
+          },
+          "children": [
+            {
+              "id": "emp_104",
+              "name": "Козлова Елена",
+              "attributes": {
+                "type": "employee",
+                "role": "Data Engineer",
+                "location": "Санкт-Петербург",
+                "status": "active",
+                "grade": "senior"
+              }
+            },
+            {
+              "id": "emp_105",
+              "name": "Морозов Игорь",
+              "attributes": {
+                "type": "employee",
+                "role": "ML Engineer",
+                "location": "Казань",
+                "status": "vacation",
+                "grade": "middle"
+              }
+            }
+          ]
+        },
+        {
+          "id": "team_qa",
+          "name": "Команда QA",
+          "attributes": {
+            "type": "team",
+            "location": "Москва",
+            "status": "active",
+            "stack": "Pytest",
+            "budget": 6000000
+          },
+          "children": [
+            {
+              "id": "emp_106",
+              "name": "Волкова Анна",
+              "attributes": {
+                "type": "employee",
+                "role": "QA Lead",
+                "location": "Москва",
+                "status": "active",
+                "grade": "senior"
+              }
+            },
+            {
+              "id": "emp_107",
+              "name": "Новиков Сергей",
+              "attributes": {
+                "type": "employee",
+                "role": "QA Automation",
+                "location": "Екатеринбург",
+                "status": "active",
+                "grade": "middle"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dept_ops",
+      "name": "Департамент эксплуатации",
+      "attributes": {
+        "type": "department",
+        "location": "Москва",
+        "status": "active",
+        "budget": 14000000
+      },
+      "children": [
+        {
+          "id": "team_infra",
+          "name": "Команда инфраструктуры",
+          "attributes": {
+            "type": "team",
+            "location": "Москва",
+            "status": "active",
+            "stack": "Linux",
+            "budget": 9000000
+          },
+          "children": [
+            {
+              "id": "emp_201",
+              "name": "Федоров Павел",
+              "attributes": {
+                "type": "employee",
+                "role": "DevOps Engineer",
+                "location": "Москва",
+                "status": "active",
+                "grade": "senior"
+              }
+            },
+            {
+              "id": "emp_202",
+              "name": "Смирнова Ольга",
+              "attributes": {
+                "type": "employee",
+                "role": "SRE",
+                "location": "Санкт-Петербург",
+                "status": "active",
+                "grade": "middle"
+              }
+            }
+          ]
+        },
+        {
+          "id": "team_sec",
+          "name": "Команда информационной безопасности",
+          "attributes": {
+            "type": "team",
+            "location": "Москва",
+            "status": "active",
+            "stack": "SIEM",
+            "budget": 5000000
+          },
+          "children": [
+            {
+              "id": "emp_203",
+              "name": "Лебедев Артем",
+              "attributes": {
+                "type": "employee",
+                "role": "Security Analyst",
+                "location": "Москва",
+                "status": "active",
+                "grade": "senior"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dept_analytics",
+      "name": "Департамент аналитики",
+      "attributes": {
+        "type": "department",
+        "location": "Санкт-Петербург",
+        "status": "active",
+        "budget": 12000000
+      },
+      "children": [
+        {
+          "id": "emp_301",
+          "name": "Соколова Дарья",
+          "attributes": {
+            "type": "employee",
+            "role": "Product Analyst",
+            "location": "Санкт-Петербург",
+            "status": "active",
+            "grade": "middle"
+          }
+        },
+        {
+          "id": "emp_302",
+          "name": "Кузнецов Максим",
+          "attributes": {
+            "type": "employee",
+            "role": "BI Analyst",
+            "location": "Москва",
+            "status": "archived",
+            "grade": "junior"
+          }
+        }
+      ]
+    }
+  ]
+}
