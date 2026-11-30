@@ -15,7 +15,8 @@ class TestHierarchicalIndexEngine(unittest.TestCase):
 
     def test_initial_build_stats(self) -> None:
         stats = self.engine.get_stats()
-        self.assertEqual(stats.node_count, 21)
+        self.assertEqual(stats.node_count, len(self.db))
+        self.assertGreaterEqual(stats.node_count, 21)
         self.assertEqual(stats.max_depth, 3)
         self.assertGreaterEqual(stats.indexed_fields, 5)
         self.assertEqual(stats.incremental_updates, 0)
@@ -88,7 +89,7 @@ class TestHierarchicalIndexEngine(unittest.TestCase):
             loaded_engine = HierarchicalIndexEngine(fresh_db, auto_build=False)
             stats = loaded_engine.load_index(idx_path)
 
-            self.assertEqual(stats.node_count, 21)
+            self.assertEqual(stats.node_count, len(fresh_db))
             self.assertEqual(
                 loaded_engine.path_index.get_by_path(
                     "/company/dept_it/team_backend/emp_101"

@@ -82,7 +82,7 @@ class TestHierarchicalDatabase(unittest.TestCase):
 class TestParsersAndDatasets(unittest.TestCase):
     def test_load_sample_json_and_xml(self) -> None:
         org = load_database("data/organization.json")
-        self.assertEqual(len(org), 21)
+        self.assertGreaterEqual(len(org), 21)
         self.assertEqual(
             org.get_node("emp_101").path,
             "/company/dept_it/team_backend/emp_101",

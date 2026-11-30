@@ -154,6 +154,17 @@ class TestCliIntegration(unittest.TestCase):
         self.assertEqual(code, 0)
         self.assertIn("Ускор.", out)
 
+    def test_gui_parser_and_module_import(self) -> None:
+        from src.cli import build_parser
+        from src.gui import HierarchicalIndexApp, launch_gui
+
+        parser = build_parser()
+        args = parser.parse_args(["gui", "data/organization.json"])
+        self.assertEqual(args.command, "gui")
+        self.assertEqual(args.file, "data/organization.json")
+        self.assertTrue(callable(launch_gui))
+        self.assertIsNotNone(HierarchicalIndexApp)
+
 
 if __name__ == "__main__":
     unittest.main()

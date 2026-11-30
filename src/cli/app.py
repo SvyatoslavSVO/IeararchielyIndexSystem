@@ -304,6 +304,12 @@ def _cmd_interactive(args: argparse.Namespace) -> int:
             print(f"Ошибка: {exc}")
 
 
+def _cmd_gui(args: argparse.Namespace) -> int:
+    from src.gui.app import launch_gui
+
+    return launch_gui(initial_file=args.file)
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="hdb-index",
@@ -351,6 +357,10 @@ def build_parser() -> argparse.ArgumentParser:
     p_repl = sub.add_parser("interactive", help="Интерактивный режим работы с БД и индексом")
     p_repl.add_argument("file", help="Путь к файлу БД (.json или .xml)")
     p_repl.set_defaults(func=_cmd_interactive)
+
+    p_gui = sub.add_parser("gui", help="Запустить графический интерфейс (tkinter)")
+    p_gui.add_argument("file", nargs="?", default=None, help="Начальный файл БД (.json или .xml)")
+    p_gui.set_defaults(func=_cmd_gui)
 
     return parser
 

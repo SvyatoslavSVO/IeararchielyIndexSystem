@@ -238,6 +238,17 @@
             "status": "archived",
             "grade": "junior"
           }
+        },
+        {
+          "id": "emp_303",
+          "name": "Кравцов Святослав",
+          "attributes": {
+            "type": "employee",
+            "role": "Data Analyst",
+            "location": "Москва",
+            "status": "active",
+            "grade": "middle"
+          }
         }
       ]
     }
